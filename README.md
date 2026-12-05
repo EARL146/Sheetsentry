@@ -1,5 +1,5 @@
 # SheetSentry
-
+This project is open-source and free to use under the MIT License.
 **SheetSentry** is a spreadsheet validation and pre-ingestion data quality SaaS built with React, TypeScript, Express, and MySQL. It checks recurring CSV and Excel (`.xlsx`) files against reusable validation rules before they enter downstream workflows, flags row- and cell-level issues, neutralizes dangerous spreadsheet formulas, and exports styled multi-sheet Excel and clean CSV reports.
 
 ## Key Features
